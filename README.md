@@ -1,24 +1,16 @@
-<div align="center">
+## Hi there 👋
 
-# Ashuvardhan Parsha
+<!--
+**ashuvardhanparsha/ashuvardhanparsha** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-![Ashuvardhan Parsha developer dashboard](assets/profile-dashboard.svg)
+Here are some ideas to get you started:
 
-</div>
-
-## > Projects
-
-- [P1](https://github.com/ashuvardhanparsha/P1)
-- [project](https://github.com/ashuvardhanparsha/project)
-
-## > Skills
-
-`Java` · `HTML` · `CSS` · `JavaScript` · `AI & ML`
-
----
-
-<div align="center">
-
-`$ build. learn. solve. repeat.`
-
-</div>
+- 🔭 I’m currently working on ...
+- 🌱 I’m currently learning ...
+- 👯 I’m looking to collaborate on ...
+- 🤔 I’m looking for help with ...
+- 💬 Ask me about ...
+- 📫 How to reach me: ...
+- 😄 Pronouns: ...
+- ⚡ Fun fact: ...
+-->
